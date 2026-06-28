@@ -1,0 +1,27 @@
+### Listar Productos
+GET http://localhost:3000/products
+
+### Crear Producto
+POST http://localhost:3000/products
+Content-Type: application/json  
+
+{
+    "name": "Camiseta Oversize",
+    "description": "Camisa de algodón de alta calidad",
+    "price": 9.99,
+    "stock": 100,
+    "image": "product1.jpg"
+}
+
+### Crear Producto con Imagen
+POST http://localhost:3000/products
+Content-Type: application/json  
+
+{
+    "name": "Camiseta Normal",
+    "description": "Camisa de algodón de alta calidad",
+    "price": 9.99,
+    "stock": 10,
+    "image": "product2.jpg"
+}
+
